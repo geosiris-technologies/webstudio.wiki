@@ -101,4 +101,4 @@ Shows / hide the console view. The console will prompt messages from the UI or t
 
 # EPC graph
 
-See [graph]().
+See [graph page](https://github.com/geosiris-technologies/webstudio/wiki/Graph-View).
