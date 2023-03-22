@@ -1,7 +1,7 @@
 Welcome to the Webstudio wiki!
 
 # Description
-Webstudio is a web application that can edit energyml data ([RESQML](https://www.energistics.org/resqml-data-standards/), [WITSML](https://www.energistics.org/witsml-data-standards//), [PRODML](https://www.energistics.org/prodml-data-standards/).
+Webstudio is a web application that can edit energyml data ([RESQML](https://www.energistics.org/resqml-data-standards/), [WITSML](https://www.energistics.org/witsml-data-standards//), [PRODML](https://www.energistics.org/prodml-data-standards/)).
 
 # Energyml version support :
 The Webstudio can handle multiple versions of energyml standard.
