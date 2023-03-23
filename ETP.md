@@ -49,7 +49,7 @@ It is possible to visualize in 3D an object from an etp server. For now it is po
 - PolylinesSetRepresentation as points cloud
 - PointSetRepresentation as points cloud
 
-![etp get resources visualization](https://github.com/geosiris-technologies/webstudio/blob/main/doc/image/etp/interface_modal_etp_visualize.png)
+![etp get resources visualization](https://github.com/geosiris-technologies/webstudio/blob/main/doc/image/etp/interface_modal_etp_vsualize.png)
 
 To visualize an element, select it in the list an then press the *"Visualize data object"* button.
 Then go to the [3D menu option](https://github.com/geosiris-technologies/webstudio/wiki/Menus#3d-view-).
