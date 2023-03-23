@@ -39,7 +39,7 @@ See [validation page]().
 
 ### Save all open elements :
 
-Save every modification done on every open tab (see. [tab]()).
+Save every modification done on every open tab (see. [tab](https://github.com/geosiris-technologies/webstudio/wiki/Objects-editing#edit-object)).
 
 ### Clear workspace :
 
@@ -60,7 +60,7 @@ Example of this view :
 
 ### ETP requests
 
-See [ETP]().
+See [ETP](https://github.com/geosiris-technologies/webstudio/wiki/_new#list-objects-on-a-specific-dataspace-getresouces).
 
 ### Show Common properties dictionary :
 
