@@ -60,7 +60,7 @@ Example of this view :
 
 ### ETP requests
 
-See [ETP](https://github.com/geosiris-technologies/webstudio/wiki/_new#list-objects-on-a-specific-dataspace-getresouces).
+See [ETP](https://github.com/geosiris-technologies/webstudio/wiki/ETP).
 
 ### Show Common properties dictionary :
 
