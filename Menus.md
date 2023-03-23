@@ -47,7 +47,7 @@ Remove everything from workspace. ⚠️ Use with caution.
 
 ### 3D view : 
 
-See [3D view]().
+See [3D view](https://github.com/geosiris-technologies/webstudio/wiki/ETP#3d-visualization).
 
 ### Firp view :
 
