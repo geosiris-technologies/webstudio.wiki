@@ -35,7 +35,7 @@ Example of a workspace tree view :
 
 ### Validate workspace :
 
-See [validation page]().
+See [validation page](https://github.com/geosiris-technologies/webstudio/wiki/Data-Validation).
 
 ### Save all open elements :
 
