@@ -57,7 +57,7 @@ The interface will show your representation in a dedicated 3D vue.
 
 ![3d view](https://github.com/geosiris-technologies/webstudio/blob/main/doc/image/etp/interface_modal_3d_view.png)
 
-⚠️ the data mport into the 3D view may take some times. If you do not see any data after a minute, check the console to see logs. 
+⚠️ The data import into the 3D view may take some times. If you do not see any data after a minute, check the console to see logs. 
 
 When the data has been imported in the view, it should appear in the *"scene panel"* on the right. 
 
