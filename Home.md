@@ -21,3 +21,7 @@ The Webstudio can load EPC/Xml files.
 Loaded energyml elements can be exported as an EPC file. But each energyml object can be independantly translated into a single xml or into a json representation (using [Gson package](https://github.com/google/gson)).
 
 
+# Give it a go :
+You can test a light version of the Webstudio [here](http://webstudio.geosiris.com/editor).
+
+Please exchange with us, and give us feedbacks and contact us if you want to operate it on other business usecases.
