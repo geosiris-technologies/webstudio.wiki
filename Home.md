@@ -24,4 +24,6 @@ Loaded energyml elements can be exported as an EPC file. But each energyml objec
 # Give it a go :
 You can test a light version of the Webstudio [here](http://webstudio.geosiris.com/editor).
 
+⚠️ Please do not use Chrome browser, you may encounter some use trouble with it. (Firefox and Opera works well)
+
 Please exchange with us, and give us feedbacks and contact us if you want to operate it on other business usecases.
